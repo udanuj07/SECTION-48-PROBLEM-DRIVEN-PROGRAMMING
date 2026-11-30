@@ -1,10 +1,3 @@
-// Graph type: Directed, Weighted, Cyclic
-// Example: weighted state machine of a traffic signal.
-// Properties:
-//  - Directed: a transition goes only from one state to the next.
-//  - Weighted: each edge stores the seconds spent before the transition.
-//  - Cyclic: RED -> GREEN -> YELLOW -> RED repeats.
-
 #include <iostream>
 #include <string>
 #include <vector>
@@ -28,7 +21,6 @@ int main() {
         }
     }
 
-    // Follow the transitions until we return to the starting state.
     int current = 0, total = 0;
     do {
         total += adj[current][0].seconds;
