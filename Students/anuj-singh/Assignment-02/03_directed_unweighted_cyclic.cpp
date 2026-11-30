@@ -1,15 +1,7 @@
-// Graph type: Directed, Unweighted, Cyclic
-// Example: citation graph where revised papers cite each other.
-// Properties:
-//  - Directed: A -> B means paper A cites paper B.
-//  - Unweighted: a citation either exists or does not.
-//  - Cyclic: P1 -> P2 -> P3 -> P1 forms a directed cycle.
-
 #include <iostream>
 #include <vector>
 using namespace std;
 
-// color: 0 = not visited, 1 = on the current path, 2 = finished
 bool hasCycle(int u, const vector<vector<int>> &adj, vector<int> &color) {
     color[u] = 1;
     for (int v : adj[u]) {
